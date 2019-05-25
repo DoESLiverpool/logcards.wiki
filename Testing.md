@@ -1,4 +1,4 @@
-This is a list of problems that have occurred that it would be nice to test for if we managed to put together a test suite one day.
+This is a list of problems that have occurred that it would be nice to test for if we managed to put together a test suite one day. As mentioned in [Github issue #914](https://github.com/DoESLiverpool/somebody-should/issues/914)
  * No internet - The script was actually written so that it wouldn't require internet access and usually works fine if the internet is down, but... we've had a few issues creep in over the years:
     * Kindle access via SSH - we added the ability for the script to SSH into a local kindle and change the screen, but if there was an internet problem or the kindle wasn't online this could cause the script to hang.
     * Slack updates - the script was updated to notify slack when people arrived, but this added a dependency on working internet, when the internet was down, the script would hang.
